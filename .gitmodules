@@ -1,4 +1,4 @@
 [submodule "nolongerevil/server"]
 	path = nolongerevil/server
-	url = https://github.com/Dennis-DZ/NoLongerEvil-SelfHosted.git
+	url = https://github.com/Sc00tz/NoLongerEvil-SelfHosted.git
 	branch = fix/pin-hatchling-version
